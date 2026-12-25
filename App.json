@@ -1,1 +1,1 @@
-{"expo":{"name":"MJ Dollar Jobs","slug":"mj-dollar-jobs","icon":"./icon.png","splash":{"image":"./icon.png","resizeMode":"contain","backgroundColor":"#111827"}}}
+{"expo":{"name":"MJ Dollar Jobs","slug":"mj-dollar-jobs","version":"1.0.0","icon":"./icon.png","splash":{"image":"./icon.png","resizeMode":"contain","backgroundColor":"#111827"},"android":{"package":"com.mjsmiles.mjdollarjobs"},"ios":{"bundleIdentifier":"com.mjsmiles.mjdollarjobs"}}}
