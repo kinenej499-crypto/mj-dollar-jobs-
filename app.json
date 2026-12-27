@@ -5,6 +5,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "mjdollarjobs",
+    "owner": "mjsmiles-team",
     "android": {
       "package": "com.mjsmiles.mjdollarjobs"
     },
