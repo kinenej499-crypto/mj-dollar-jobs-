@@ -10,6 +10,11 @@
     },
     "ios": {
       "bundleIdentifier": "com.mjsmiles.mjdollarjobs"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "34161b9a-a23e-4c67-b98c-4b76d38dc208"
+      }
     }
   }
 }
