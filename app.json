@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "mj-dollar-jobs",
+    "slug": "mj-dollar-jobs",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mjdollarjobs",
+    "android": {
+      "package": "com.mjsmiles.mjdollarjobs"
+    },
+    "ios": {
+      "bundleIdentifier": "com.mjsmiles.mjdollarjobs"
+    }
+  }
+}
